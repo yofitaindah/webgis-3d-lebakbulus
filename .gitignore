@@ -1,0 +1,6 @@
+# Folder library (berat, jangan di-push)
+node_modules/
+
+# Folder hasil build
+dist/
+.DS_Store
